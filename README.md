@@ -1,73 +1,82 @@
-# Hey, I'm Mudasir Ahmed 👋
-### Aspiring Data Analyst | IT Student | Excel → Python → SQL → Power BI
+🧭 Who Am I?
 
----
+I'm a 4th-year IT student on a structured Zero to Hero journey to become a professional data analyst. I believe data tells stories that drive real decisions — and I'm learning to read those stories, clean the mess, find the patterns, and present the insights clearly.
 
-## 🧭 Who Am I?
+Currently completing a full data analysis roadmap — from Excel fundamentals all the way to SQL, Python, and Power BI.
 
-I'm an IT student on a mission to become a professional data analyst. I believe data tells stories that drive real decisions — and I'm learning to read those stories, clean the mess, find the patterns, and present the insights.
 
-I'm currently on a structured Zero to Hero learning roadmap, building real skills one module at a time — starting with Excel, then moving into SQL, Python, and Power BI.
+"Data is the crime scene. The analyst is the detective. My job is to ask the right questions, find the clues, and tell people what actually happened — and what to do next."
 
----
 
-## 🛠️ Skills
 
-### Currently Learning
-| Tool | Topics Covered | Status |
-|------|---------------|--------|
-| Microsoft Excel | Data entry, formatting, formulas (SUM, IF, VLOOKUP), Pivot Tables, data cleaning, charts, dashboards | ✅ Phase 1 & 2 Complete |
-| SQL | Coming soon | 🔜 |
-| Python | Coming soon | 🔜 |
-| Power BI | Coming soon | 🔜 |
 
-### Excel Skills Breakdown
-- ✅ Data entry & formatting (data types, number formats, clean tables)
-- ✅ Essential formulas — SUM, AVERAGE, COUNT, MIN, MAX, IF
-- ✅ Lookup functions — VLOOKUP, XLOOKUP
-- ✅ Sorting & filtering — multi-level sort, filter by value/condition
-- ✅ Pivot Tables — group, summarize, cross-tabulate thousands of rows
-- ✅ Data cleaning — remove duplicates, fix blanks, TRIM, PROPER, convert text to numbers
-- ✅ Charts & visualization — bar, line, pie, column — choosing the right chart
-- ✅ Excel dashboards — KPI cards, charts, summary tables in one professional view
+🛠️ Skills
 
----
+✅ Excel — Phase 1 & 2 Complete
 
-## 📁 Projects
+SkillStatusData entry, formatting, data types✅ DoneEssential formulas — SUM, AVERAGE, COUNT, MIN, MAX, IF✅ DoneLookup functions — VLOOKUP, XLOOKUP✅ DoneSorting & filtering — multi-level, filter by condition✅ DonePivot Tables — group, summarize, cross-tabulate✅ DoneData cleaning — duplicates, blanks, TRIM, PROPER, text-to-number✅ DoneCharts & visualization — bar, line, pie, column✅ DoneExcel dashboards — KPI cards, charts, summary tables✅ Done
 
-### 🔹 Project 1 — Store Sales Analysis *(In Progress)*
-**Tools:** Excel
-**Description:** Raw sales data from 3 Pakistani cities (Karachi, Lahore, Islamabad) across 3 products (Phone, Laptop, Tablet). Cleaned the data, built Pivot Tables, created charts, and assembled a professional dashboard.
+✅ Analyst Thinking — Phase 3 Complete
 
-**What I did:**
-- Removed duplicates and fixed inconsistent city names
-- Used VLOOKUP to match product details across sheets
-- Built a Pivot Table showing revenue by city and product
-- Created a bar chart and pie chart for visual storytelling
-- Assembled everything into a one-page Excel dashboard
+SkillStatusExploratory Data Analysis (EDA) — 5-question framework✅ DoneBasic Statistics — Mean, Median, Mode, Range, % Change✅ DoneStorytelling with Data — findings + recommendations✅ Done
 
-**Key Insight:** Lahore generated slightly higher revenue than Karachi despite fewer transactions — meaning Lahore sold higher-value products on average.
+🔜 Coming Soon
 
----
+ToolStatusSQL🔜 NextPython for Data Analysis🔜 ComingPower BI🔜 Coming
 
-### 🔹 Project 2 — Student Performance Dashboard *(Coming Soon)*
-**Tools:** Excel + Pivot Tables + Charts
 
----
+📁 Projects
 
-### 🔹 Project 3 — Business KPI Dashboard *(Coming Soon)*
-**Tools:** Excel + Advanced Formulas
+🔹 Project 1 — Consumer Electronics Sales Analysis (Completed)
 
----
+Tools: Excel | Data: 60 orders, 5 cities, 5 products, Q1 2024
 
-### 🔹 Project 4 — Capstone: Full Analysis *(Coming Soon)*
-**Tools:** Excel + SQL + Python + Power BI
+What I did:
 
----
 
-## 🗺️ My Learning Roadmap
+Cleaned raw data — removed 1 duplicate, fixed 2 inconsistent city names, filled blank revenue cells, trimmed extra spaces from product names
+Used VLOOKUP to match product details across sheets
+Built Pivot Tables showing revenue by city and product
+Created bar chart and pie chart for visual storytelling
+Assembled a one-page Excel dashboard with KPI cards
+Performed full EDA using the 5-question framework
+Applied basic statistics — Mean (240,873 PKR), Median (220,000 PKR), Range (842,500 PKR)
 
-```
+
+My Analyst Paragraph:
+
+
+"This analysis covers Q1 2024 sales data for a consumer electronics retailer across 5 Pakistani cities with 60 orders totaling 14.2M PKR. Lahore generated the highest revenue at 4,647,500 PKR — leading all cities by a significant margin. Laptops produced the highest revenue per unit at 85,000 PKR despite lower volume than Smartphones. I recommend running targeted Laptop promotions in Quetta and Peshawar — the two lowest performing cities — to drive revenue growth in Q2 2024."
+
+
+
+Key Insights:
+
+
+Lahore = top city by revenue (4.6M PKR)
+Mean (240,873) > Median (220,000) → large outlier order exists in data
+Laptop = highest revenue per unit at 85,000 PKR each
+January → February revenue change = ~0% (flat, consistent market)
+
+
+
+🔹 Project 2 — Student Performance Dashboard (Coming Soon)
+
+Tools: Excel + Pivot Tables + Charts
+
+
+🔹 Project 3 — Business KPI Dashboard (Coming Soon)
+
+Tools: Excel + Advanced Formulas
+
+
+🔹 Project 4 — Capstone: Full Analysis (Coming Soon)
+
+Tools: Excel + SQL + Python + Power BI
+
+
+🗺️ My Learning Roadmap
+
 PHASE 1 — Excel Foundations          ✅ COMPLETE
   Module 1:  What is Data Analysis?
   Module 2:  Excel Interface
@@ -82,13 +91,13 @@ PHASE 2 — Excel for Analysis          ✅ COMPLETE
   Module 9:  Charts & Visualization
   Module 10: Excel Dashboard
 
-PHASE 3 — Thinking Like an Analyst    🔄 IN PROGRESS
+PHASE 3 — Thinking Like an Analyst    ✅ COMPLETE
   Module 11: Exploratory Data Analysis (EDA)
   Module 12: Basic Statistics
   Module 13: Storytelling with Data
 
-PHASE 4 — Expand the Toolkit          🔜 COMING SOON
-  Module 14: Introduction to SQL
+PHASE 4 — Expand the Toolkit          🔄 IN PROGRESS
+  Module 14: Introduction to SQL       👈 Currently here
   Module 15: Introduction to Python
   Module 16: Introduction to Power BI
 
@@ -97,28 +106,33 @@ PHASE 5 — Real Projects & Portfolio   🔜 COMING SOON
   Project 2: Student Performance Dashboard
   Project 3: Business KPI Dashboard
   Project 4: Capstone — Full Analysis
-```
 
----
 
-## 📊 GitHub Stats
+📊 My Analyst Toolkit Progress
 
-![Mudasir's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+Excel        ████████████████████  100% ✅
+SQL          ░░░░░░░░░░░░░░░░░░░░    0% 🔜
+Python       ░░░░░░░░░░░░░░░░░░░░    0% 🔜
+Power BI     ░░░░░░░░░░░░░░░░░░░░    0% 🔜
+Statistics   ████████████░░░░░░░░   60% 📈
+EDA          ████████████████░░░░   80% 📈
+Storytelling ████████████░░░░░░░░   60% 📈
 
----
 
-## 📬 Connect With Me
+📬 Connect With Me
 
-- 📧 Email: musamudasir19@gmail.com
 
-- 🌍 Location: Karachi, Pakistan
+📧 Email: musamudasir19@gmail.com
+🌍 Location: Sindh, Pakistan
+🎓 University: University of Sindh, IT Department (Expected 2027)
 
----
 
-## 💬 My Analyst Mindset
 
-> *"Data is the crime scene. The analyst is the detective. My job is to ask the right questions, find the clues, and tell people what actually happened — and what to do next."*
+📈 GitHub Stats
 
----
+Show Image
 
-⭐ **If you're also learning data analysis, feel free to follow my journey!**
+Show Image
+
+
+⭐ Currently learning SQL — follow my journey as I expand from Excel to the full analyst toolkit!
